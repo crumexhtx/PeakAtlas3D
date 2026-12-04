@@ -166,8 +166,8 @@ export function metaForPermitsIndex() {
 
 export function metaForPermitSystem(system) {
   return {
-    title: `${system.name} — Permit Guide | PeakAtlas3D`,
-    description: String(system.summary).slice(0, 300),
+    title: system.seoTitle ?? `${system.name} — Permit Guide | PeakAtlas3D`,
+    description: system.seoDescription ?? String(system.summary).slice(0, 300),
     path: permitHref(system.id),
   }
 }

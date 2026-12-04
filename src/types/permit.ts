@@ -17,6 +17,8 @@ export type PermitWindow = {
 export type PermitSystem = {
   id: string
   name: string
+  seoTitle?: string
+  seoDescription?: string
   peakIds: string[]
   agency: string
   type: PermitType
