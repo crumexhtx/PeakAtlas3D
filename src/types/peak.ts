@@ -102,6 +102,12 @@ export type Peak = PeakIndex & {
    * Prefer this over truncating `description` in document meta.
    */
   seoMetaDescription?: string
+  /**
+   * Optional page title override for peak pages (include "PeakAtlas3D" at the end).
+   * Use only when the default "{name} Trip Guide & 3D Map" does not match how
+   * people search for the peak.
+   */
+  seoTitle?: string
   /** Year of first recorded ascent, or descriptive note when unknown. */
   firstAscent: string
   /** Plain-language difficulty for atlas browsing. */
