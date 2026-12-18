@@ -1130,7 +1130,7 @@
     "difficultyTier": "day-hike",
     "bestSeason": "Jun–Oct",
     "whyNotable": "Colorado icon with a road, cog railway, and vast prairie views.",
-    "description": "An iconic Front Range landmark above Colorado Springs, reachable by trail, cog railway, or the Pikes Peak Highway.",
+    "description": "An iconic Front Range landmark above Colorado Springs and the easternmost fourteener in the United States, reachable by Barr Trail (Class 1), the Crags Trail (Class 2), cog railway, or the Pikes Peak Highway.",
     "permitStatus": "not_required",
     "permitRequired": false,
     "nearestTown": {
@@ -1451,7 +1451,7 @@
     "difficultyTier": "day-hike",
     "bestSeason": "Apr–Jun, Sep–Nov",
     "whyNotable": "Highest peak in Death Valley National Park; classic desert high-point hike.",
-    "description": "Death Valley’s high point in the Panamint Range — a long desert ridge walk with views from Badwater Basin to Mount Whitney on clear days.",
+    "description": "Death Valley’s high point in the Panamint Range — a long desert ridge walk with views from Badwater Basin to Mount Whitney on clear days. The standard route is a roughly 14-mile round trip from Mahogany Flat campground on an NPS-maintained trail; no permit is required.",
     "permitStatus": "not_required",
     "permitRequired": false,
     "nearestTown": {
@@ -2013,7 +2013,7 @@
     "difficultyTier": "snow-glacier",
     "bestSeason": "Jun–Sep",
     "whyNotable": "The roof of the Alps and Western Europe’s highest summit.",
-    "description": "Western Europe’s highest summit and the birthplace of modern alpinism, rising above Chamonix and Courmayeur.",
+    "description": "Western Europe’s highest summit and the birthplace of modern alpinism, rising above Chamonix and Courmayeur on the France–Italy border. The Goûter Route from Saint-Gervais is the most popular line to the top; the Trois Monts route starts from Chamonix.",
     "permitStatus": "not_required",
     "permitRequired": false,
     "nearestTown": {
@@ -4865,7 +4865,7 @@
     "difficultyTier": "scramble",
     "bestSeason": "Jul–Sep",
     "whyNotable": "Postcard Maroon Bells summit; among Colorado’s most iconic Elk Mountain 14ers.",
-    "description": "The higher Maroon Bell — a Class 3 South Ridge classic above Maroon Lake and one of Colorado’s most photographed mountain pairs.",
+    "description": "The higher of the two Maroon Bells (with North Maroon Peak), about 12 miles southwest of Aspen — a Class 3 South Ridge classic above Maroon Lake and one of Colorado’s most photographed mountain pairs.",
     "permitStatus": "required",
     "permitRequired": true,
     "nearestTown": {

@@ -3835,7 +3835,7 @@
     "prominenceFt": 5510,
     "range": "Front Range",
     "country": "USA",
-    "description": "An iconic Front Range landmark above Colorado Springs, reachable by trail, cog railway, or the Pikes Peak Highway.",
+    "description": "An iconic Front Range landmark above Colorado Springs and the easternmost fourteener in the United States, reachable by Barr Trail (Class 1), the Crags Trail (Class 2), cog railway, or the Pikes Peak Highway.",
     "firstAscent": "1820",
     "difficulty": "Walk-up",
     "nearestTown": {
@@ -3946,7 +3946,7 @@
     ],
     "bestSeason": "Jun–Oct",
     "whyNotable": "Colorado icon with a road, cog railway, and vast prairie views.",
-    "seoMetaDescription": "Plan Pikes Peak: Walk-up — best Jun–Oct — Front Range, Colorado — trip notes and 3D terrain on PeakAtlas3D.",
+    "seoMetaDescription": "Pikes Peak map: 14,115 ft (4,302 m) above Manitou Springs, Colorado, 38.841°N 105.042°W. 3D terrain, Barr Trail and Crags routes, best Jun–Oct, no summit permit.",
     "difficultyTier": "day-hike",
     "permitRequired": false,
     "permitStatus": "not_required",
@@ -5121,12 +5121,12 @@
     "prominenceFt": 6168,
     "range": "Panamint Range",
     "country": "USA",
-    "description": "Death Valley’s high point in the Panamint Range — a long desert ridge walk with views from Badwater Basin to Mount Whitney on clear days.",
+    "description": "Death Valley’s high point in the Panamint Range — a long desert ridge walk with views from Badwater Basin to Mount Whitney on clear days. The standard route is a roughly 14-mile round trip from Mahogany Flat campground on an NPS-maintained trail; no permit is required.",
     "firstAscent": "Unknown / Indigenous",
     "difficulty": "Class 1–2 hike",
     "bestSeason": "Apr–Jun, Sep–Nov",
     "whyNotable": "Highest peak in Death Valley National Park; classic desert high-point hike.",
-    "seoMetaDescription": "Plan Telescope Peak: Class 1–2 hike — best Apr–Jun, Sep–Nov — Panamint Range, California — trip notes and 3D terrain on PeakAtlas3D.",
+    "seoMetaDescription": "Telescope Peak hike: 11,043 ft, highest point in Death Valley National Park, California. About 14 miles round trip from Mahogany Flat, no permit, best Apr–Jun and Sep–Nov. 3D map.",
     "nearestTown": {
       "name": "Furnace Creek",
       "region": "California",
@@ -5161,7 +5161,14 @@
         "note": "Easy refuel in Furnace Creek after the summit."
       }
     ],
-    "trails": [],
+    "trails": [
+      {
+        "name": "Telescope Peak Trail (Mahogany Flat)"
+      },
+      {
+        "name": "Shorty’s Well route (Hanaupah Canyon)"
+      }
+    ],
     "photo": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Telescope_Peak_from_Badwater_2.jpg/960px-Telescope_Peak_from_Badwater_2.jpg",
       "credit": "Stan Shebs",
@@ -7592,7 +7599,7 @@
     "prominenceFt": 15410,
     "range": "Graian Alps",
     "country": "France",
-    "description": "Western Europe’s highest summit and the birthplace of modern alpinism, rising above Chamonix and Courmayeur.",
+    "description": "Western Europe’s highest summit and the birthplace of modern alpinism, rising above Chamonix and Courmayeur on the France–Italy border. The Goûter Route from Saint-Gervais is the most popular line to the top; the Trois Monts route starts from Chamonix.",
     "firstAscent": "1786",
     "difficulty": "Alpine glacier",
     "nearestTown": {
@@ -7719,7 +7726,7 @@
     ],
     "bestSeason": "Jun–Sep",
     "whyNotable": "The roof of the Alps and Western Europe’s highest summit.",
-    "seoMetaDescription": "Explore Mont Blanc on a 3D topographic map — Western Europe’s high point, Alps glacier routes, elevation, and Chamonix–Courmayeur staging towns.",
+    "seoMetaDescription": "Mont Blanc map: 15,774 ft (4,808 m) on the France–Italy border, 45.833°N 6.865°E. 3D terrain, Goûter and Trois Monts routes, Chamonix and Courmayeur staging.",
     "difficultyTier": "snow-glacier",
     "permitRequired": false,
     "permitStatus": "not_required",
@@ -19546,7 +19553,7 @@
     "prominenceFt": 2336,
     "range": "Elk Mountains",
     "country": "USA",
-    "description": "The higher Maroon Bell — a Class 3 South Ridge classic above Maroon Lake and one of Colorado’s most photographed mountain pairs.",
+    "description": "The higher of the two Maroon Bells (with North Maroon Peak), about 12 miles southwest of Aspen — a Class 3 South Ridge classic above Maroon Lake and one of Colorado’s most photographed mountain pairs.",
     "firstAscent": "1890s",
     "difficulty": "Class 3 scramble",
     "aliases": [
@@ -19555,7 +19562,8 @@
     ],
     "bestSeason": "Jul–Sep",
     "whyNotable": "Postcard Maroon Bells summit; among Colorado’s most iconic Elk Mountain 14ers.",
-    "seoMetaDescription": "Plan Maroon Peak: Class 3 scramble — best Jul–Sep — Elk Mountains, Colorado — trip notes and 3D terrain on PeakAtlas3D.",
+    "seoTitle": "Maroon Peak (Maroon Bells): Climb & Permits | PeakAtlas3D",
+    "seoMetaDescription": "Maroon Peak, the higher of the two Maroon Bells near Aspen, Colorado: 14,156 ft, Class 3 South Ridge, best Jul–Sep. Scenic Area access rules and 3D terrain.",
     "nearestTown": {
       "name": "Aspen",
       "region": "Colorado",
