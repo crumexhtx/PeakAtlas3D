@@ -226,7 +226,9 @@ export function metaForPeak(peak: Peak, _country?: string | null) {
       : clipDescription(`${description} Location: ${location}.`)
 
   return {
-    title: `${peak.name} Trip Guide & 3D Map · ${location} | PeakAtlas3D`,
+    title:
+      peak.seoTitle?.trim() ||
+      `${peak.name} Trip Guide & 3D Map · ${location} | PeakAtlas3D`,
     description: withLocation,
     image: peakImage(peak),
     path,

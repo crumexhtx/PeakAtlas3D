@@ -701,7 +701,9 @@ for (const peak of peaks) {
   const path = `/peak/${peak.id}`
   const url = `${siteUrl}${path}`
   writeRoute(template, path, {
-    title: `${peak.name} Trip Guide & 3D Map · ${peakLocationLabel(peak)} | PeakAtlas3D`,
+    title:
+      peak.seoTitle?.trim() ||
+      `${peak.name} Trip Guide & 3D Map · ${peakLocationLabel(peak)} | PeakAtlas3D`,
     description: peakDescription(peak),
     image: peakImage(peak),
     bodyHtml: peakCrawlableBody(peak, url, countryLandingHrefForPeak(peak)),
