@@ -5550,7 +5550,7 @@
     "lat": 52.2353,
     "lon": -10.2542,
     "elevationFt": 3123,
-    "prominenceFt": 3123,
+    "prominenceFt": 3064,
     "range": "Dingle Peninsula",
     "country": "Ireland",
     "aliases": [
@@ -5561,8 +5561,8 @@
     "difficulty": "Strenuous day hike",
     "difficultyTier": "strenuous-hike",
     "bestSeason": "Apr–Oct",
-    "whyNotable": "Ireland’s #2 summit and a dramatic Atlantic pilgrimage mountain on the Dingle Peninsula.",
-    "description": "Second-highest peak in Ireland — a coastal massif above the Dingle Peninsula with Pilgrim’s Path and Faha Ridge approaches.",
+    "whyNotable": "One of Ireland’s ten highest peaks, with the greatest prominence of any Irish mountain except Carrauntoohil, and the end of the Cosán na Naomh pilgrimage trail.",
+    "description": "Highest mountain on the Dingle Peninsula in County Kerry and the highest in Ireland outside the MacGillycuddy’s Reeks. The Faha Route (Pilgrim’s Path) takes about 4–5 hours; the Saint’s Route (Cosán na Naomh) is the easiest way up, and the full Brandon Group ridge traverse takes 6–7 hours.",
     "permitStatus": "not_required",
     "permitRequired": false,
     "nearestTown": {
