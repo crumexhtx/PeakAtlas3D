@@ -22160,10 +22160,10 @@
     "lat": 52.2353,
     "lon": -10.2542,
     "elevationFt": 3123,
-    "prominenceFt": 3123,
+    "prominenceFt": 3064,
     "range": "Dingle Peninsula",
     "country": "Ireland",
-    "description": "Second-highest peak in Ireland — a coastal massif above the Dingle Peninsula with Pilgrim’s Path and Faha Ridge approaches.",
+    "description": "Highest mountain on the Dingle Peninsula in County Kerry and the highest in Ireland outside the MacGillycuddy’s Reeks. The Faha Route (Pilgrim’s Path) takes about 4–5 hours; the Saint’s Route (Cosán na Naomh) is the easiest way up, and the full Brandon Group ridge traverse takes 6–7 hours.",
     "firstAscent": "Unknown",
     "difficulty": "Strenuous day hike",
     "difficultyTier": "strenuous-hike",
@@ -22172,8 +22172,8 @@
       "Brandon Mountain"
     ],
     "bestSeason": "Apr–Oct",
-    "whyNotable": "Ireland’s #2 summit and a dramatic Atlantic pilgrimage mountain on the Dingle Peninsula.",
-    "seoMetaDescription": "Plan Mount Brandon: Strenuous day hike — best Apr–Oct — Dingle Peninsula, Kerry — trip notes and 3D terrain on PeakAtlas3D.",
+    "whyNotable": "One of Ireland’s ten highest peaks, with the greatest prominence of any Irish mountain except Carrauntoohil, and the end of the Cosán na Naomh pilgrimage trail.",
+    "seoMetaDescription": "Mount Brandon hike: 952 m (3,123 ft), highest peak on the Dingle Peninsula, Kerry. Faha Route (Pilgrim’s Path) takes 4–5 hours, no summit permit, best Apr–Oct. 3D map.",
     "nearestTown": {
       "name": "Dingle",
       "region": "Kerry",
@@ -22203,7 +22203,14 @@
         "note": "Easy refuel in Dingle after the summit."
       }
     ],
-    "trails": [],
+    "trails": [
+      {
+        "name": "Faha Route (Pilgrim’s Path)"
+      },
+      {
+        "name": "Saint’s Route (Cosán na Naomh)"
+      }
+    ],
     "photo": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Mount_Brandon.jpg/960px-Mount_Brandon.jpg",
       "credit": "Ingo Mehling",
